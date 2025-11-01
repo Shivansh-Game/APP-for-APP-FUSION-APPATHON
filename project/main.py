@@ -217,10 +217,20 @@ def get_daily_challenge():
         {"text": "Write a function that reverses a string without using slicing."},
         {"text": "Create a list of squares from 1 to 10 using list comprehension."},
         {"text": "Explain the difference between a list and a tuple."},
+        {"text": "Write a function that removes repeated ending characters (e.g., 'helloooo' → 'hello', 'noooo!!!' → 'no!') using regex."},
+        {"text": "Create a function count_occurrences(lst) that counts how many times each element appears in a list without using collections.Counter."},
+        {"text": "Make a script that reads all .py files in the current folder and prints their total line count, skipping blank lines and comments."},
+        {"text": "Implement a simple Caesar cipher that can both encrypt and decrypt strings. Example: 'attack' → 'dwwdfn' for shift 3."},
+        {"text": "Sort a list of words by their length, but words of equal length should stay in alphabetical order."},
+        {"text": "Write a console stopwatch: press Enter to start, press Enter again to stop, and print elapsed seconds."},
+        {"text": "Create a recursive function that prints a pyramid pattern of '*' characters for any given height."},
+        {"text": "Given a nested dictionary, write a function find_key(d, target) that finds and returns all values matching the target key, no matter how deep."},
+        {"text": "Build a script that stores your daily logs in a journal.json file — append today's date and user input note each time it runs."},
+        {"text": "Generate a strong random password with letters, numbers, and symbols. Let the user choose the length."},
         {"text": "Write a function that counts vowels in a word."},
         {"text": "How do you handle exceptions using try-except in Python?"},
         {"text": "Write a Python class for a simple Bank Account."},
-        {"text": "Use a dictionary to count how many times each letter appears in a string."},
+        {"text": "Use a dictionary to count how many times each letter appears in a string."}
     ]
     
     today = datetime.date.today().timetuple().tm_yday  # day number (1–365)
